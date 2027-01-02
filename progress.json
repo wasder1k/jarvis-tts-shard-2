@@ -2,10 +2,10 @@
   "shard": "jarvis-tts-shard-2",
   "repo": "wasder1k/jarvis-tts-shard-2",
   "model": "ru_jarvis_shard2",
-  "generated": 15860,
+  "generated": 16250,
   "target": 16250,
-  "percent": 97.6,
-  "status": "running",
+  "percent": 100.0,
+  "status": "success",
   "run_url": "https://github.com/wasder1k/jarvis-tts-shard-2/actions/runs/53255889716",
-  "updated_at": "2027-01-02T05:57:04Z"
+  "updated_at": "2027-01-02T05:58:05Z"
 }
